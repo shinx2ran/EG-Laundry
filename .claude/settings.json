@@ -1,5 +1,7 @@
 {
   "permissions": {
-    "deny": ["Agent(fork)"]
+    "deny": [
+      "Agent(fork)"
+    ]
   }
 }
